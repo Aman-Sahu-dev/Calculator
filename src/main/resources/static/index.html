@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Web Calculator</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- History Sidebar -->
+        <aside class="history-panel glass">
+            <div class="panel-header">
+                <h2>History</h2>
+                <div class="session-badge" id="session-id-display">Session: ...</div>
+            </div>
+            <ul class="history-list" id="history-list">
+                <!-- History items will be injected here -->
+            </ul>
+        </aside>
+
+        <!-- Main Calculator UI -->
+        <main class="calculator-container glass">
+            <!-- Display -->
+            <div class="display">
+                <div class="expression-display" id="expression"></div>
+                <div class="main-display" id="result">0</div>
+            </div>
+
+            <!-- Keypad -->
+            <div class="keypad">
+                <button class="btn btn-action" data-action="clear">AC</button>
+                <button class="btn btn-action" data-action="delete">C</button>
+                <button class="btn btn-operator" data-action="operator" data-val="/">/</button>
+                <button class="btn btn-operator" data-action="operator" data-val="x">x</button>
+
+                <button class="btn btn-number" data-val="7">7</button>
+                <button class="btn btn-number" data-val="8">8</button>
+                <button class="btn btn-number" data-val="9">9</button>
+                <button class="btn btn-operator" data-action="operator" data-val="-">-</button>
+
+                <button class="btn btn-number" data-val="4">4</button>
+                <button class="btn btn-number" data-val="5">5</button>
+                <button class="btn btn-number" data-val="6">6</button>
+                <button class="btn btn-operator" data-action="operator" data-val="+">+</button>
+
+                <button class="btn btn-number" data-val="1">1</button>
+                <button class="btn btn-number" data-val="2">2</button>
+                <button class="btn btn-number" data-val="3">3</button>
+                <button class="btn btn-equals" data-action="calculate" rowspan="2">=</button>
+
+                <button class="btn btn-number btn-zero" data-val="0">0</button>
+                <button class="btn btn-number" data-val=".">.</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
